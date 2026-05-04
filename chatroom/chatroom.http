@@ -1,0 +1,6 @@
+@chatroom_HostAddress = http://localhost:5140
+
+GET {{chatroom_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
